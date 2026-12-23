@@ -19,7 +19,7 @@ graph TD
     classDef firewall fill:#c0392b,stroke:#FFFFFF,stroke-width:2px,color:#fff;
     classDef network fill:#2c3e50,stroke:#FFFFFF,stroke-width:2px,color:#fff;
     classDef compute fill:#2980b9,stroke:#FFFFFF,stroke-width:2px,color:#fff;
-    
+
     subgraph WAN [ISP / Borda]
         ONT[ONT Intelbras <br/>Modo Bridge]:::firewall
     end
@@ -27,7 +27,7 @@ graph TD
     subgraph CORE [Core L2 / Mesh]
         R_Mesh1[TP-Link EX521<br/>Master Router]:::network
         R_Mesh2[TP-Link EX521<br/>Mesh Node]:::network
-        
+
         ONT ==>|WAN/PPPoE| R_Mesh1
         R_Mesh1 ==>|Backhaul UTP| R_Mesh2
     end
