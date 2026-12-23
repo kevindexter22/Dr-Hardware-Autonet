@@ -14,7 +14,6 @@ Trarei aqui a visão do que está sendo implementado, assim como um pouco da bas
 #### Diagrama L1-L2: Topologia Física e Data Link
 
 ```mermaid
-
 graph TD
     %% Classes de Estilo L1/L2
     classDef firewall fill:#c0392b,stroke:#FFFFFF,stroke-width:2px,color:#fff;
@@ -58,7 +57,6 @@ graph TD
         SW2 --- RPi3B_3
         SW2 --- RPi3B_4
     end
-
 ```
 
 #### Diagrama L3-L7: Arquitetura Lógica e Ecossistema OSS
@@ -132,7 +130,6 @@ graph TD
     GRAF_LOKI -.->|Logs| GRAF
     SPDT -.->|Métricas| GRAF
     ZBS --- GRAF
-
 ```
 
 ##
