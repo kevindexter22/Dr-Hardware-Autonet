@@ -1036,4 +1036,4 @@ A reconciliação deve confirmar que os arquivos monitorados estão sincronizado
 
 ------------------------------------------------------------------------
 
-###### ℹ️ Documentação operacional de SSL/TLS e sincronização Nginx HA.
+###### ℹ️ Parte do projeto Dr. Hardware Autonet - Licenciado sob a licença MIT.
