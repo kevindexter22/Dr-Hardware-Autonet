@@ -1,3 +1,5 @@
+<h6 align="right">Leia esta página em <a href="https://github.com/kevindexter22/Dr-Hardware-Autonet/blob/main/01-infrastructure/network-core/services/reverse-proxy/cloudflare_tunnel_rocky_linux_9.en.md" target="_blank" rel="noopener noreferrer">🇧🇷 Português</a></h6>
+
 # Cloudflare: DNS Migration, Tunnel, and `cloudflared` on Rocky Linux 9
 
 ![Status](https://img.shields.io/badge/Status-OPERATIONAL-green)
