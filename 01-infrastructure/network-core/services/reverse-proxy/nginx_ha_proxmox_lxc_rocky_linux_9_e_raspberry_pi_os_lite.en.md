@@ -1,3 +1,5 @@
+<h6 align="right">Leia esta página em <a href="https://github.com/kevindexter22/Dr-Hardware-Autonet/blob/main/01-infrastructure/network-core/services/reverse-proxy/nginx_ha_proxmox_lxc_rocky_linux_9_e_raspberry_pi_os_lite.md" target="_blank" rel="noopener noreferrer">🇧🇷 Português</a></h6>
+
 # Nginx HA: Proxmox LXC Rocky Linux 9 + Raspberry Pi OS Lite
 
 ![Status](https://img.shields.io/badge/Status-OPERATIONAL-green)
