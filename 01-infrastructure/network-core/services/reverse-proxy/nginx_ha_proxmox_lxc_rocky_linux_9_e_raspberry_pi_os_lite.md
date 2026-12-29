@@ -1108,5 +1108,4 @@ Na Raspberry, use `sudo`.
 
 ---
 
-###### ℹ️ Parte do projeto de infraestrutura — documentação operacional.
-
+###### ℹ️ Parte do projeto Dr. Hardware Autonet - Licenciado sob a licença MIT.
