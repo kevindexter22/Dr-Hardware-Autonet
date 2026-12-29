@@ -1107,4 +1107,4 @@ Use `sudo` on Raspberry Pi.
 
 ---
 
-###### ℹ️ Part of the infrastructure project — operational documentation.
+###### ℹ️ Part of the Dr. Hardware Autonet project - Licensed under the MIT license.
