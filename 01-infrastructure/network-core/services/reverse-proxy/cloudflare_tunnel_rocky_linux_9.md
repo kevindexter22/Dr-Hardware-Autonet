@@ -506,4 +506,4 @@ que a origem esteja correta.
 
 ------------------------------------------------------------------------
 
-###### ℹ️ Parte do projeto Dr. Hardware Network --- documentação operacional.
+###### ℹ️ Parte do projeto Dr. Hardware Autonet - Licenciado sob a licença MIT.
