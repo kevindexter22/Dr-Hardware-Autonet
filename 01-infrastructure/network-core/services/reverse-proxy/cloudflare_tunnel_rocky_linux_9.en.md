@@ -500,4 +500,4 @@ the origin is correct.
 
 ------------------------------------------------------------------------
 
-###### ℹ️ Part of the Dr. Hardware Network project --- operations documentation.
+###### ℹ️ Part of the Dr. Hardware Autonet project - Licensed under the MIT license.
