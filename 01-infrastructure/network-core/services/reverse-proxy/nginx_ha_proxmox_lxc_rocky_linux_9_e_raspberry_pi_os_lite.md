@@ -1,4 +1,4 @@
-<h6 align="right">Read this page in <a href="https://github.com/kevindexter22/Dr-Hardware-Autonet/blob/main/01-infrastructure/network-core/services/netbox-stack/netbox-server/netbox_lxc_setup.en.md" target="_blank" rel="noopener noreferrer">🇬🇧 English</a></h6>
+<h6 align="right">Read this page in <a href="https://github.com/kevindexter22/Dr-Hardware-Autonet/blob/main/01-infrastructure/network-core/services/reverse-proxy/nginx_ha_proxmox_lxc_rocky_linux_9_e_raspberry_pi_os_lite.en.md" target="_blank" rel="noopener noreferrer">🇬🇧 English</a></h6>
 
 
 # Nginx HA: Proxmox LXC Rocky Linux 9 + Raspberry Pi OS Lite
