@@ -1,3 +1,5 @@
+<h6 align="right">Leia esta página em <a href="https://github.com/kevindexter22/Dr-Hardware-Autonet/blob/main/01-infrastructure/network-core/services/reverse-proxy/SSL_NGINX_HA.md" target="_blank" rel="noopener noreferrer">🇧🇷 Português</a></h6>
+
 # Nginx HA: SSL/TLS, Let's Encrypt and Certificate Sync
 
 ![Status](https://img.shields.io/badge/Status-OPERATIONAL-green) ![Rocky
