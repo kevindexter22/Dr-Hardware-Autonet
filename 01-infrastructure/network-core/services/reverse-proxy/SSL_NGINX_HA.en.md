@@ -1005,4 +1005,4 @@ Reconciliation should confirm that all monitored files are synchronized. The rem
 
 ------------------------------------------------------------------------
 
-###### ℹ️ Operations guide for SSL/TLS and Nginx HA sync.
+###### ℹ️ Part of the Dr. Hardware Autonet project - Licensed under the MIT license.
