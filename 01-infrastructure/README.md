@@ -34,7 +34,7 @@ graph TD
 
     subgraph LOC_01 [Local 01 - Compute Edge]
         SW1[Switch TP-Link<br/>8p Gigabit]:::network
-        R_Cams[TP-Link wr841n<br/>DD-WRT]:::network
+        R_Cams[TP-Link TL-WR840N]:::network
         RPi4B[Raspberry Pi 4B<br/>4GB]:::compute
         RPi3B_1[Raspberry Pi 3B<br/>Zabbix Proxy]:::compute
         RPi3B_2[Raspberry Pi 3B<br/>Samba OPL]:::compute
@@ -47,10 +47,10 @@ graph TD
     end
 
     subgraph LOC_02 [Local 02 - Compute Core]
-        SW2[Switch Overtek<br/>8p Fast/Giga]:::network
+        SW2[Switch Mercusys<br/>8p Fast/Giga]:::network
         HP[HP Pavilion G4<br/>Bare-metal]:::compute
-        RPi3B_3[Raspberry Pi 3B<br/>DNS/Radius]:::compute
-        RPi3B_4[Raspberry Pi 3B<br/>Node Extra]:::compute
+        RPi3B_3[Raspberry Pi 3B<BR>NGINXRP2]:::compute
+        RPi3B_4[Raspberry Pi 3B<BR>Gestao2]:::compute
 
         R_Mesh2 -->|Uplink| SW2
         SW2 --- HP
