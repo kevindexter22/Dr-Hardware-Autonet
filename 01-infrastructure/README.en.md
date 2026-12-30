@@ -52,7 +52,7 @@ graph TD
         SW2[Switch Mercusys<br/>8p Fast/Giga]:::network
         HP[HP Pavilion G4<br/>Bare-metal]:::compute
         RPi3B_3[Raspberry Pi 3B<BR>NGINXRP2]:::compute
-        RPi3B_4[Raspberry Pi 3B<BR>Gestao2]:::compute
+        RPi3B_4[Raspberry Pi 3B<BR>MGMT2]:::compute
 
         R_Mesh2 -->|Uplink| SW2
         SW2 --- HP
