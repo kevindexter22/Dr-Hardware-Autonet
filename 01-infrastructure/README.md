@@ -47,7 +47,7 @@ graph TD
     end
 
     subgraph LOC_02 [Local 02 - Compute Core]
-        SW2[Switch Mercusys<br/>8p Fast/Giga]:::network
+        SW2[Switch Mercusys<br/>8p Gigabit]:::network
         HP[HP Pavilion G4<br/>Bare-metal]:::compute
         RPi3B_3[Raspberry Pi 3B<BR>NGINXRP2]:::compute
         RPi3B_4[Raspberry Pi 3B<BR>Gestao2]:::compute
