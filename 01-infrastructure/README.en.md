@@ -16,29 +16,28 @@ Here, I will show what I am building. I will also show some theory, the reason f
 #### L1-L2 Diagram: Physical Topology e Data Link
 
 ```mermaid
-
 graph TD
-    %% L1/L2 Style Classes
+    %% Classes de Estilo L1/L2
     classDef firewall fill:#c0392b,stroke:#FFFFFF,stroke-width:2px,color:#fff;
     classDef network fill:#2c3e50,stroke:#FFFFFF,stroke-width:2px,color:#fff;
     classDef compute fill:#2980b9,stroke:#FFFFFF,stroke-width:2px,color:#fff;
-    
-    subgraph WAN [ISP / Edge]
-        ONT[Intelbras ONT <br/>Bridge Mode]:::firewall
+
+    subgraph WAN [ISP / Borda]
+        ONT[ONT Intelbras <br/>Modo Bridge]:::firewall
     end
 
-    subgraph CORE [L2 Core / Mesh]
+    subgraph CORE [Core L2 / Mesh]
         R_Mesh1[TP-Link EX521<br/>Master Router]:::network
         R_Mesh2[TP-Link EX521<br/>Mesh Node]:::network
-        
+
         ONT ==>|WAN/PPPoE| R_Mesh1
-        R_Mesh1 ==>|UTP Backhaul| R_Mesh2
+        R_Mesh1 ==>|Backhaul UTP| R_Mesh2
     end
 
-    subgraph LOC_01 [Location 01 - Compute Edge]
-        SW1[TP-Link Switch<br/>8-Port Gigabit]:::network
-        R_Cams[TP-Link wr841n<br/>DD-WRT]:::network
-        RPi4B[Raspberry Pi 4B<br/>4GB]:::compute
+    subgraph LOC_01 [Local 01 - Compute Edge]
+        SW1[Switch TP-Link<br/>8p Gigabit]:::network
+        R_Cams[TP-Link TL-WR840N]:::network
+        RPi4B[Raspberry Pi 4B 4GB<br/>Docker]:::compute
         RPi3B_1[Raspberry Pi 3B<br/>Zabbix Proxy]:::compute
         RPi3B_2[Raspberry Pi 3B<br/>Samba OPL]:::compute
 
@@ -49,11 +48,11 @@ graph TD
         SW1 --- RPi3B_2
     end
 
-    subgraph LOC_02 [Location 02 - Compute Core]
-        SW2[Overtek Switch<br/>8-Port Fast/Giga]:::network
+    subgraph LOC_02 [Local 02 - Compute Core]
+        SW2[Switch Mercusys<br/>8p Fast/Giga]:::network
         HP[HP Pavilion G4<br/>Bare-metal]:::compute
-        RPi3B_3[Raspberry Pi 3B<br/>DNS/Radius]:::compute
-        RPi3B_4[Raspberry Pi 3B<br/>Extra Node]:::compute
+        RPi3B_3[Raspberry Pi 3B<BR>NGINXRP2]:::compute
+        RPi3B_4[Raspberry Pi 3B<BR>Gestao2]:::compute
 
         R_Mesh2 -->|Uplink| SW2
         SW2 --- HP
